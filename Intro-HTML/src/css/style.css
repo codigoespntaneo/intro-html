@@ -1,0 +1,16 @@
+*{
+    list-style: none;
+}
+
+h1{
+    color: red;
+    font-size: 50px;
+    text-align: center;
+}
+
+.text{
+    color: pink;
+    font-size: 20px;
+    text-align: center;
+}
+
